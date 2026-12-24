@@ -1,17 +1,28 @@
 import React, { useState } from 'react'
 import './Navbar.css'
 import { assets } from '../../assets/assets'
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 
 const Navbar = ({setShowLogin}) => {
   const [menu,setmenu] = useState("Home");
+  const navigate = useNavigate();
+
+  const showFullMenu = () => {
+    setmenu("Menu");
+    navigate('/menu');
+  };
+
+  const showHome = () => {
+    setmenu("Home");
+    navigate('/');
+  };
 
   return (
     <div className='navbar'>
       <Link to="/"><img src={assets.logo} alt="" className= "logo "/></Link>
       <ul className='navbar-menu'>
-        <li onClick={()=>setmenu("Home")} className={menu==="Home"?"active":""}>Home</li>
-        <li onClick={()=>setmenu("Menu")} className={menu==="Menu"?"active":""}>Menu</li>
+        <li onClick={showHome} className={menu==="Home"?"active":""}>Home</li>
+        <li onClick={showFullMenu} className={menu==="Menu"?"active":""}>Menu</li>
         <li onClick={()=>setmenu("Mobile-app")} className={menu==="Mobile-app"?"active":""}>Mobile-app</li>
         <li onClick={()=>setmenu("Contact us")} className={menu==="Contact us"?"active":""}>Contact us</li>
         </ul>

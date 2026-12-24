@@ -1,3 +1,4 @@
+/* eslint-disable react-refresh/only-export-components */
 import { createContext, useEffect, useState } from "react";
 import { food_list } from "../assets/assets";
 
@@ -15,7 +16,15 @@ const StoreContextProvider = (props) => {
     }
 
     const removeFromCart = (itemId) => {
-        setCartItems((prev)=>({...prev,[itemId]:prev[itemId]-1}))
+        setCartItems((prev)=> {
+            const nextCount = (prev[itemId] || 0) - 1;
+            if (nextCount <= 0) {
+                const nextCart = { ...prev };
+                delete nextCart[itemId];
+                return nextCart;
+            }
+            return { ...prev, [itemId]: nextCount };
+        })
     }
 
     useEffect(()=>{

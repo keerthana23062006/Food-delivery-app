@@ -1,0 +1,27 @@
+.cart { margin: 45px 0 80px; color: #454545; }
+.cart-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 28px; }
+.cart-header h1 { color: #333; font-size: 28px; }
+.cart-exit { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border: 1px solid #e2e2e2; border-radius: 50%; color: #555; font-size: 27px; line-height: 1; transition: background-color .2s, color .2s; }
+.cart-exit:hover { background-color: tomato; color: white; }
+.cart-items-title { display: grid; grid-template-columns: .8fr 2fr 1fr 1fr 1fr .5fr; align-items: center; gap: 20px; font-size: 15px; }
+.cart-items-title:first-child { color: #808080; font-size: 14px; }
+.cart-items-item { padding: 18px 0; border-top: 1px solid #e2e2e2; }
+.cart-items-item img { width: 62px; height: 62px; object-fit: cover; border-radius: 8px; }
+.cart-remove { border: 0; background: transparent; color: #e05252; font-size: 27px; line-height: 1; cursor: pointer; }
+.cart-bottom { display: flex; justify-content: flex-end; margin-top: 55px; }
+.cart-total { width: min(100%, 430px); }
+.cart-total h2 { margin-bottom: 20px; font-size: 24px; }
+.cart-total-row { display: flex; justify-content: space-between; margin: 12px 0; color: #555; }
+.cart-total hr { border: 0; border-top: 1px solid #e2e2e2; }
+.cart-total-grand { color: #222; font-size: 17px; }
+.cart-checkout, .cart-empty-button { display: inline-block; margin-top: 18px; padding: 13px 22px; border-radius: 4px; background: tomato; color: white; font-size: 14px; transition: opacity .2s; }
+.cart-checkout:hover, .cart-empty-button:hover { opacity: .85; }
+.cart-empty { padding: 70px 20px; text-align: center; }
+.cart-empty h2 { margin-bottom: 10px; color: #333; }
+.cart-empty p { color: #777; }
+@media (max-width: 700px) {
+  .cart-items-title { grid-template-columns: 54px 1.7fr .8fr .8fr .9fr 24px; gap: 8px; font-size: 13px; }
+  .cart-items-title:first-child p:first-child { visibility: hidden; }
+  .cart-items-item img { width: 54px; height: 54px; }
+  .cart-bottom { justify-content: stretch; }
+}

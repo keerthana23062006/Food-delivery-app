@@ -1,0 +1,19 @@
+.place-order { display: grid; grid-template-columns: 1.4fr .8fr; gap: 80px; margin: 55px 0 100px; color: #454545; }
+.place-order-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 25px; }
+.place-order-heading h1 { color: #333; font-size: 28px; }
+.back-to-cart { color: tomato; font-size: 14px; }
+.delivery-form { display: flex; flex-direction: column; gap: 15px; }
+.delivery-form input { width: 100%; padding: 14px 15px; border: 1px solid #d8d8d8; border-radius: 4px; outline: none; font-size: 15px; }
+.delivery-form input:focus { border-color: tomato; }
+.form-row { display: flex; gap: 15px; }
+.order-summary { align-self: start; padding: 25px; border: 1px solid #e4e4e4; border-radius: 8px; }
+.order-summary h2 { margin-bottom: 22px; color: #333; font-size: 22px; }
+.summary-row { display: flex; justify-content: space-between; margin: 14px 0; color: #555; }
+.order-summary hr { border: 0; border-top: 1px solid #e4e4e4; }
+.summary-total { color: #222; font-size: 17px; }
+.place-order-button { width: 100%; margin-top: 18px; padding: 14px; border: 0; border-radius: 4px; background: tomato; color: white; cursor: pointer; font-size: 15px; }
+.place-order-button:hover { opacity: .85; }
+@media (max-width: 750px) {
+  .place-order { grid-template-columns: 1fr; gap: 35px; margin-top: 30px; }
+  .form-row { flex-direction: column; }
+}
